@@ -13,3 +13,7 @@ NOTE: You don't need to include the Google Android Gradle plugin, because it is 
 ## Tasks
 
 [[Build Script Dependencies Task]]
+
+## Versioning
+
+[[Versioning]]
