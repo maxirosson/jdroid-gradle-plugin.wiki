@@ -12,6 +12,8 @@ NOTE: You don't need to include the Google Android Gradle plugin, because it is 
 
 ## Versioning
 
+[[Versioning]]
+
 The plugin will automatically generate the version code and version name (in the case of an application project) and the library version (in the case of an android library project) following some best practices. You can read more about this [here](https://medium.com/@maxirosson/versioning-android-apps-d6ec171cfd82).
 
 In order to configure the version, you need to define 4 properties before the plugin apply. 
