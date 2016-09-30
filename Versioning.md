@@ -8,7 +8,7 @@ The following example will generate project version _**1.2.3-SNAPSHOT**_ or _**1
     ext.VERSION_MINOR = 2
     ext.VERSION_PATCH = 3
 
-    apply plugin: 'com.jdroid.XXX'
+    apply plugin: 'com.jdroid.XXXX'
 
 ## Environment Configuration
 
