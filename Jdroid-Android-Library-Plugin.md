@@ -14,6 +14,10 @@ NOTE: You don't need to include the Google Android Gradle plugin, because it is 
 
 [[Build Script Dependencies Task]]
 
+[[Verify Missing Translations Between Locales Task]]
+
+[[Verify Missing Translations Task]]
+
 ## Versioning
 
 [[Versioning]]
