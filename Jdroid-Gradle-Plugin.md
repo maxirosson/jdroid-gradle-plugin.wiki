@@ -7,3 +7,7 @@ Follow these instructions:
 Add the following line to your `build.gradle`:
 
     apply plugin: 'com.jdroid.gradle.plugin'
+
+## Tasks
+
+[[Build Script Dependencies Task]]
