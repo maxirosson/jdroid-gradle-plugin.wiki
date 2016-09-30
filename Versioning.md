@@ -8,7 +8,9 @@ The following example will generate project version _**1.2.3-SNAPSHOT**_ or _**1
     ext.VERSION_MINOR = 2
     ext.VERSION_PATCH = 3
 
-    apply plugin: 'com.jdroid.java'
+    apply plugin: 'com.jdroid.XXX'
+
+## Environment Configuration
 
 ###### Major Version
 
@@ -39,3 +41,7 @@ The version classifier. The default value is **'SNAPSHOT'** if the **SNAPSHOT** 
 Whether the version classifier should be **SNAPSHOT** or not. The default value is **true**
 
     SNAPSHOT = false
+
+## Tasks
+
+[[Increment Version Tasks]]
