@@ -14,4 +14,4 @@ Add the following buildscript dependency
       }
     }
 
-Replace all the X.Y.Z by the [latest jdroid version](https://github.com/maxirosson/jdroid/releases/latest)
+Replace all the X.Y.Z by the [latest jdroid gradle plugin version](https://github.com/maxirosson/jdroid-gradle-plugin/releases/latest)
