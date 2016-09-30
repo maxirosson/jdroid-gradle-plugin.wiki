@@ -11,3 +11,7 @@ Add the following line to your `build.gradle`:
 ## Tasks
 
 [[Build Script Dependencies Task]]
+
+## Versioning
+
+[[Versioning]]
