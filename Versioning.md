@@ -45,3 +45,5 @@ Whether the version classifier should be **SNAPSHOT** or not. The default value 
 ## Tasks
 
 [[Increment Version Tasks]]
+
+[[Print Version Task]]
