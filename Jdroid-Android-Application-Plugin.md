@@ -43,6 +43,8 @@ The plugin adds the following configuration to your build script
 
 [[Verify Missing Translations Task]]
 
+[[Copy APKs Task]]
+
 ## Versioning
 
 [[Versioning]]
