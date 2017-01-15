@@ -14,9 +14,9 @@ The plugin adds the following configuration to your build script
 
     android {
         compileSdkVersion 24
-        buildToolsVersion "24.0.2"
+        buildToolsVersion "25.0.2"
         defaultConfig {
-            minSdkVersion 15
+            minSdkVersion 16
             targetSdkVersion 24
         }
         compileOptions {
