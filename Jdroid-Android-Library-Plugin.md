@@ -18,6 +18,8 @@ NOTE: You don't need to include the Google Android Gradle plugin, because it is 
 
 [[Verify Missing Translations Task]]
 
+[[Prefix Verification Task]]
+
 ## Versioning
 
 [[Versioning]]
