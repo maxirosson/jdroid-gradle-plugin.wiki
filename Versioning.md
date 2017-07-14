@@ -21,6 +21,12 @@ Whether the version classifier should be **SNAPSHOT** or not. The default value 
 
     SNAPSHOT = false
 
+###### Local
+
+Whether the version classifier should include **LOCAL** or not. The default value is **false**
+
+    LOCAL = true
+
 ## Tasks
 
 [[Increment Version Tasks]]
