@@ -1,34 +1,13 @@
 The plugin will automatically generate the project version following the semantic versioning guidelines.
 
-In order to configure the version, you need to define 3 properties before the plugin apply. 
+In order to configure the version, you need to define it before the plugin apply. If you don't assign a version, '0.1.0' will be assigned by default and a warning will be displayed.
 
 The following example will generate project version _**1.2.3-SNAPSHOT**_ or _**1.2.3**_ if your run your gradle commands with _**-PSNAPSHOT=false**_
 
-    ext.VERSION_MAJOR = 1
-    ext.VERSION_MINOR = 2
-    ext.VERSION_PATCH = 3
-
+    version = '1.2.3'
     apply plugin: 'com.jdroid.XXXX'
 
 ## Environment Configuration
-
-###### Major Version
-
-The major version number. The default value is **1**
-
-    VERSION_MAJOR = 1
-
-###### Minor Version
-
-The minor version number. The default value is **0**
-
-    VERSION_MINOR = 1
-
-###### Patch Version
-
-The patch version number. The default value is **0**
-
-    VERSION_PATCH = 1
 
 ###### Version Classifier
 
