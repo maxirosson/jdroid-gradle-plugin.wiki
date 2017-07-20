@@ -159,3 +159,9 @@ Whether to enable or not build time timestamp constant on BuildConfig. Enabling 
 Whether to publish artifacts for all configurations, not just the default one. The default value is **true**.
 
     PUBLISH_NON_DEFAULT = false
+
+###### Splits disabled
+
+Disable the **android.splits.abi** and **android.splits.density** flags. The default value is **false**
+
+    SPLITS_DISABLED = true
