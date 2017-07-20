@@ -162,6 +162,24 @@ Whether to publish artifacts for all configurations, not just the default one. T
 
 ###### Splits disabled
 
-Disable the **android.splits.abi** and **android.splits.density** flags. The default value is **false**
+Disable the **android.splits.abi** and **android.splits.density** flags. Useful to reduce building times on development. The default value is **false**
 
     SPLITS_DISABLED = true
+
+###### PNG Crunching disabled
+
+Disable the PNG crunching. Useful to reduce building times on development. The default value is **false**
+
+    PNG_CRUNCHING_DISABLED = true
+
+###### Res Configs
+
+Configure the **android.defaultConfig.resConfigs**. The default value is **null**
+
+    RES_CONFIGS = ['en', 'es']
+
+###### Debug resConfigs
+
+Configure the **android.defaultConfig.resConfigs**, overriding the RES_CONFIGS property. Define just one language to reduce building times on development. The default value is **null**
+
+    DEBUG_RES_CONFIGS = en
