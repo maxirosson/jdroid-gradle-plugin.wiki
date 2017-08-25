@@ -181,3 +181,21 @@ Configure the **android.defaultConfig.resConfigs**. The default value is **null*
 Configure the **android.defaultConfig.resConfigs**, overriding the RES_CONFIGS property. Define just one language to reduce building times on development. The default value is **null**
 
     DEBUG_RES_CONFIGS = en
+
+###### Compile SDK Version
+
+Configure the **android.compileSdkVersion**.
+
+    ANDROID_COMPILE_SDK_VERSION = 26
+
+###### Target SDK Version
+
+Configure the **android.targetSdkVersion**.
+
+    ANDROID_TARGET_SDK_VERSION = 26
+
+###### Build Tools Version
+
+Configure the **android.buildToolsVersion**.
+
+    ANDROID_BUILD_TOOLS_VERSION = '26.0.1'
