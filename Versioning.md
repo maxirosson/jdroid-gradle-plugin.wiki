@@ -27,6 +27,12 @@ Whether the version classifier should include **LOCAL** or not. The default valu
 
     LOCAL = true
 
+###### Version Timestamp
+
+Whether the version classifier should include a timestamp or not. The default value is **false**
+
+    VERSION_TIMESTAMP_ENABLED = true
+
 ## Tasks
 
 [[Increment Version Tasks]]
