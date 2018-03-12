@@ -14,7 +14,7 @@
 
 [[Versioning]]
 
-The plugin will automatically generate the version code and version name (in the case of an application project) and the library version (in the case of an android library project) following some best practices. You can read more about this [here](https://medium.com/@maxirosson/versioning-android-apps-d6ec171cfd82).
+The plugin will automatically generate the version code and version name (in the case of an application project) and the library version (in the case of an android library project) following some best practices. It will also force to follow the [Semantic Versioning](https://semver.org/) guidelines. You can read more about this [here](https://medium.com/@maxirosson/versioning-android-apps-d6ec171cfd82).
 
 In order to configure the version, you need to define 2 properties before the plugin apply. 
 
