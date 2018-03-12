@@ -1,4 +1,4 @@
-The plugin will automatically generate the project version following the semantic versioning guidelines.
+The plugin will automatically force the project version to follow the semantic versioning guidelines.
 
 In order to configure the version, you need to define it before the plugin apply. If you don't assign a version, _**0.1.0**_ will be assigned by default and a warning will be displayed.
 
