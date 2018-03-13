@@ -9,29 +9,21 @@ The following example will generate project version _**1.2.3-SNAPSHOT**_ or _**1
 
 ## Environment Configuration
 
-###### Version Classifier
+###### VERSION_CLASSIFIER
 
-The version classifier. The default value is **'SNAPSHOT'** if the **SNAPSHOT** property is **true**
+The version classifier. Optional String. The default value is **'SNAPSHOT'** if the **SNAPSHOT** property is **true**
 
-    VERSION_CLASSIFIER = 'free'
+###### SNAPSHOT
 
-###### Snapshot
+Whether the version classifier should be **SNAPSHOT** or not. Requited Boolean. The default value is **true**
 
-Whether the version classifier should be **SNAPSHOT** or not. The default value is **true**
+###### LOCAL
 
-    SNAPSHOT = false
+Whether the version classifier should include **LOCAL** or not. Requited Boolean. The default value is **false**
 
-###### Local
+###### VERSION_TIMESTAMP_ENABLED
 
-Whether the version classifier should include **LOCAL** or not. The default value is **false**
-
-    LOCAL = true
-
-###### Version Timestamp
-
-Whether the version classifier should include a timestamp or not. The default value is **false**
-
-    VERSION_TIMESTAMP_ENABLED = true
+Whether the version classifier should include a timestamp or not. Requited Boolean. The default value is **false**
 
 ## Tasks
 
