@@ -28,17 +28,13 @@ The following example will generate the version name "1.2.3-SNAPSHOT" and versio
 
 ### Configuration
 
-###### Version code prefix
+###### VERSION_CODE_PREFIX
 
-The prefix to be used to generate the version code. The default value is the minimum SDK version value.
+The prefix used to generate the version code. Optional Integer. The default value is the minimum SDK version value.
 
-    VERSION_CODE_PREFIX = 14
+###### VERSION_CODE_EXTRA_BIT
 
-###### Version code extra bit
-
-The extra bit used to generate the version code. The default value is **0**
-
-    VERSION_CODE_EXTRA_BIT = 1
+The extra bit used to generate the version code. Required Integer. The default value is **0**
 
 Environment configuration
 -----------
