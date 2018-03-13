@@ -26,6 +26,20 @@ The following example will generate the version name "1.2.3-SNAPSHOT" and versio
     apply plugin: 'com.jdroid.android.application'
     // or apply plugin: 'com.jdroid.android.library'
 
+### Configuration
+
+###### Version code prefix
+
+The prefix to be used to generate the version code. The default value is the minimum SDK version value.
+
+    VERSION_CODE_PREFIX = 14
+
+###### Version code extra bit
+
+The extra bit used to generate the version code. The default value is **0**
+
+    VERSION_CODE_EXTRA_BIT = 1
+
 Environment configuration
 -----------
 
@@ -42,18 +56,6 @@ Enable/disable the **release** build type to reduce building times. The default 
 Override the minimum SDK version. For example, if you use 21, the build will use the native Multi DEX implementation, improving the build time. The default value is **16**
 
     MIN_SDK_VERSION = 21
-
-###### Version code prefix
-
-The prefix to be used to generate the version code. The default value is the minimum SDK version value.
-
-    VERSION_CODE_PREFIX = 14
-
-###### Version code extra bit
-
-The extra bit used to generate the version code. The default value is **0**
-
-    VERSION_CODE_EXTRA_BIT = 1
 
 ###### Resource prefix
 
