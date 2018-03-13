@@ -39,7 +39,7 @@ Enable/disable the **release** build type to reduce building times. The default 
 
 ###### Minimum SDK version
 
-Override the minimum SDK version. For example, if you use 21, the build will use the native Multi DEX implementation, improving the build time. The default value is **15**
+Override the minimum SDK version. For example, if you use 21, the build will use the native Multi DEX implementation, improving the build time. The default value is **16**
 
     MIN_SDK_VERSION = 21
 
