@@ -15,15 +15,15 @@ The version classifier. Optional String. The default value is **'SNAPSHOT'** if 
 
 ###### SNAPSHOT
 
-Whether the version classifier should be **SNAPSHOT** or not. Requited Boolean. The default value is **true**
+Whether the version classifier should be **SNAPSHOT** or not. Required Boolean. The default value is **true**
 
 ###### LOCAL
 
-Whether the version classifier should include **LOCAL** or not. Requited Boolean. The default value is **false**
+Whether the version classifier should include **LOCAL** or not. Required Boolean. The default value is **false**
 
 ###### VERSION_TIMESTAMP_ENABLED
 
-Whether the version classifier should include a timestamp or not. Requited Boolean. The default value is **false**
+Whether the version classifier should include a timestamp or not. Required Boolean. The default value is **false**
 
 ## Tasks
 
